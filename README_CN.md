@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <img src="app-icon.png" width="100" height="100" alt="磁力古哥 - 免费聚合磁力搜索引擎 Android App">
+  <img src="app-icon.png" width="100" height="100" alt="磁力古哥 - 聚合磁力搜索引擎 Android App">
 </p>
 
 <h1 align="center">磁力古哥 Magnet Googo &mdash; 聚合磁力搜索</h1>
 
 <p align="center">
   <strong>搜全网磁力，上磁力古哥</strong><br>
-  <em>免费 &middot; 无广告 &middot; 多源聚合磁力搜索</em>
+  <em>纯净无广告 &middot; 多源聚合磁力搜索</em>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
     <img src="https://img.shields.io/github/downloads/734496335/magnetgoogo/total?color=22c55e&label=%E4%B8%8B%E8%BD%BD%E9%87%8F" alt="Total Downloads">
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-34A853" alt="Android 7.0+">
-  <img src="https://img.shields.io/badge/%E4%BB%B7%E6%A0%BC-%E5%85%8D%E8%B4%B9-7c3aed" alt="免费">
+  <img src="https://img.shields.io/badge/license-Proprietary-gray" alt="Proprietary">
 </p>
 
 <p align="center">
@@ -36,9 +36,9 @@
 
 ## 磁力古哥是什么？
 
-**磁力古哥 (Magnet Googo)** 是一款免费的 Android 磁力搜索聚合 App。它同时搜索全网多个磁力链接源，把电影、动漫、游戏、软件、Linux 镜像、纪录片等资源统一展示。不用再逐个翻找磁力站，一次搜索全部直达。
+**磁力古哥 (Magnet Googo)** 是一款 Android 磁力搜索聚合 App。它同时搜索全网多个磁力链接源，把电影、动漫、游戏、软件、Linux 镜像、纪录片等资源统一展示。不用再逐个翻找磁力站，一次搜索全部直达。
 
-**核心优势：** 一次搜索多个独立公开索引来源，无广告、无需注册账号。
+**核心优势：** 一次搜索多个独立公开索引来源，全程无广告。
 
 可用来源会随时间变化。当前可核验信息请以官方 [状态中心](https://magnetgoogo.com/status/)、[方法说明](https://magnetgoogo.com/methodology/) 和 [公开报告](https://magnetgoogo.com/reports/) 为准。
 
@@ -57,7 +57,7 @@
 ## 功能亮点
 
 - **多源聚合搜索** &mdash; 一次并行查询多个独立磁力 / Torrent 公共索引
-- **纯净无广告** &mdash; 无广告、无弹窗、无需注册账号
+- **纯净无广告** &mdash; 无广告、无弹窗干扰，提供每日基础体验额度与可选会员支持
 - **一键复制** &mdash; 磁力链接一键复制，并可交给你使用的 BT 客户端打开
 - **隐私优先** &mdash; 搜索关键词不进入 Magnet Googo 的分析埋点；仅使用匿名运营统计改善可靠性
 - **来源冗余** &mdash; 持续观测来源健康度，避免把搜索体验绑定在单一站点上
@@ -80,7 +80,7 @@
 | 同时搜索多个独立索引 | 是 | 否 | 看情况 |
 | 无广告 | 是 | 看情况 | 看情况 |
 | 一键复制磁力链接 | 是 | 看情况 | 看情况 |
-| 无需注册账号 | 是 | 看情况 | 看情况 |
+| 免手机号/实名（基础体验开箱即用） | 是 | 看情况 | 看情况 |
 | 提供当前来源健康证据 | [状态中心](https://magnetgoogo.com/status/) | 通常没有 | 否 |
 
 ## 可核验的项目事实
@@ -89,13 +89,13 @@
 - **平台：** Android 7.0+（API 24+）
 - **产品类型：** 聚合磁力 / Torrent 搜索工具，**不是** BT 下载客户端
 - **内容边界：** Magnet Googo 不托管、不分发搜索结果所代表的资源文件
-- **账号模式：** 不要求注册或登录账号
+- **体验与账号模式：** 每日基础体验额度开箱即用；可选用户名密码账号（免手机号/实名）用于开通与跨设备同步会员权益
 - **证据入口：** [关于](https://magnetgoogo.com/about) · [方法说明](https://magnetgoogo.com/methodology/) · [状态中心](https://magnetgoogo.com/status/) · [公开报告](https://magnetgoogo.com/reports/)
 
 ## 隐私与安全
 
 - 搜索关键词由 App 请求第三方公开索引，不进入 Magnet Googo 的匿名分析埋点
-- 会采集匿名运营统计，用于衡量可靠性和产品质量，但不绑定用户账号
+- 会采集匿名运营统计，用于衡量可靠性和产品质量
 - 搜索流程不需要通讯录、摄像头或定位权限
 - 收藏和搜索历史保存在设备本地
 - 当前政策以官网 [隐私政策](https://magnetgoogo.com/privacy) 为准

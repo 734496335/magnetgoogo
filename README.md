@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>Every Magnet Link. One Search.</strong><br>
-  <em>Free, ad-free aggregated magnet &amp; torrent search for Android</em>
+  <em>Ad-free multi-source magnet &amp; torrent search for Android</em>
 </p>
 
 <p align="center">
@@ -21,7 +21,6 @@
     <img src="https://img.shields.io/github/downloads/734496335/magnetgoogo/total?color=22c55e&label=Downloads" alt="Total Downloads">
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-34A853" alt="Android 7.0+">
-  <img src="https://img.shields.io/badge/Price-Free-7c3aed" alt="Free">
   <img src="https://img.shields.io/badge/license-Proprietary-gray" alt="Proprietary">
 </p>
 
@@ -36,9 +35,9 @@
 
 ## What is Magnet Googo?
 
-**Magnet Googo** is a free Android app that aggregates magnet link search results from multiple sources across the web. Instead of visiting magnet sites one by one (many of which go down every other week), Magnet Googo searches them all simultaneously and presents unified, ranked results.
+**Magnet Googo** is an Android app that aggregates magnet link search results from multiple sources across the web. Instead of visiting magnet sites one by one (many of which go down every other week), Magnet Googo searches them all simultaneously and presents unified, ranked results.
 
-**Core advantage:** One search across multiple independent public indexes, with no ads and no account required.
+**Core advantage:** One search across multiple independent public indexes, with zero ads.
 
 The set of available sources changes over time. For current evidence, see the official [Status](https://magnetgoogo.com/status/), [Methodology](https://magnetgoogo.com/methodology/) and [Reports](https://magnetgoogo.com/reports/) pages.
 
@@ -57,7 +56,7 @@ Tired of finding Linux ISOs, public domain documentaries, and open-source resour
 ## Key Features
 
 - **Aggregated Search** &mdash; Search multiple independent magnet and torrent indexes in parallel
-- **Ad-free and Clean** &mdash; No ads, no pop-ups, no account required
+- **Ad-free and Clean** &mdash; No ads, no pop-ups, clean Android search experience
 - **One-tap Copy** &mdash; Copy magnet links instantly and open them in your preferred BitTorrent client
 - **Privacy-first** &mdash; Search keywords are not sent to Magnet Googo analytics; anonymous operational telemetry is used to improve reliability
 - **Source Resilience** &mdash; Source health is monitored so a single unavailable index does not define the whole search experience
@@ -80,7 +79,7 @@ Tired of finding Linux ISOs, public domain documentaries, and open-source resour
 | Searches multiple independent indexes | Yes | No | Varies |
 | No ads | Yes | Varies | Varies |
 | One-tap magnet copy | Yes | Varies | Varies |
-| No account required | Yes | Varies | Varies |
+| No phone/email required (daily basic quota out of the box) | Yes | Varies | Varies |
 | Current source-health evidence | [Status](https://magnetgoogo.com/status/) | Usually unavailable | No |
 
 ## Verifiable Project Facts
@@ -89,13 +88,13 @@ Tired of finding Linux ISOs, public domain documentaries, and open-source resour
 - **Platform:** Android 7.0+ (API 24+)
 - **Product type:** aggregated magnet/torrent search tool; it is **not** a BitTorrent download client
 - **Hosting boundary:** Magnet Googo does not host or distribute the files represented by search results
-- **Account model:** no registration or user account is required
+- **Access & account model:** daily basic search quota works out of the box; optional username/password account (no phone or real-name ID required) unlocks membership sync
 - **Evidence:** [About](https://magnetgoogo.com/about) · [Methodology](https://magnetgoogo.com/methodology/) · [Status](https://magnetgoogo.com/status/) · [Reports](https://magnetgoogo.com/reports/)
 
 ## Privacy and Security
 
 - Search keywords are issued from the app to third-party public indexes and are not included in Magnet Googo's analytics telemetry
-- Anonymous operational statistics are collected to measure reliability and product quality; they are not tied to a user account
+- Anonymous operational statistics are collected to measure reliability and product quality
 - No contacts, camera or location permission is required for the search workflow
 - Favorites and search history are stored on-device
 - See the official [Privacy Policy](https://magnetgoogo.com/privacy) for the current policy
