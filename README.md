@@ -66,8 +66,8 @@ Tired of finding Linux ISOs, public domain documentaries, and open-source resour
 | Channel | Link | Note |
 |---------|------|------|
 | **GitHub Releases** | [Download Latest APK](https://github.com/734496335/magnetgoogo/releases/latest) | Recommended |
-| **Direct Download** | [Download v0.3.6](https://media.magnetgoogo.com/apk/v0.3.6/app-release.apk) | Official signed APK |
-| **LanzouCloud** | [Backup download](https://wwbdy.lanzn.com/ikJDK4kg8d7e) | **Password: 8888** |
+| **Direct Download** | [Download v0.3.7](https://media.magnetgoogo.com/apk/v0.3.7/app-release.apk) | Official signed APK |
+| **LanzouCloud** | [Backup download](https://wwbdy.lanzn.com/ich034kq9s7a) | **Password: 8888** |
 | **Official Website** | [magnetgoogo.com](https://magnetgoogo.com) | Screenshots and details |
 
 > **Requirements**: Android 7.0+ (API 24)
