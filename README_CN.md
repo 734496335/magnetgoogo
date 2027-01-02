@@ -27,7 +27,7 @@
 <p align="center">
   <a href="https://magnetgoogo.com">官网</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/734496335/magnetgoogo/releases/latest">下载 APK</a> &nbsp;&middot;&nbsp;
-  <a href="https://wwbdy.lanzn.com/iwSrr4li3j0b">蓝奏云下载（密码：8888）</a> &nbsp;&middot;&nbsp;
+  <a href="https://wwbdy.lanzn.com/iIymF4lkkdqf">蓝奏云下载（密码：8888）</a> &nbsp;&middot;&nbsp;
   <a href="https://naoshiquan.com/blog/">技术博客</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/734496335/magnetgoogo/issues">反馈</a>
 </p>
@@ -67,8 +67,8 @@
 | 渠道 | 链接 | 说明 |
 |------|------|------|
 | **GitHub Releases** | [下载最新版 APK](https://github.com/734496335/magnetgoogo/releases/latest) | 始终最新 |
-| **直接下载** | [下载 v0.3.11](https://media.magnetgoogo.com/apk/v0.3.11/app-release.apk) | 官方签名 APK |
-| **蓝奏云** | [备用下载](https://wwbdy.lanzn.com/iwSrr4li3j0b) | 国内用户推荐（密码: 8888） |
+| **直接下载** | [下载 v0.3.12](https://media.magnetgoogo.com/apk/v0.3.12/app-release.apk) | 官方签名 APK |
+| **蓝奏云** | [备用下载](https://wwbdy.lanzn.com/iIymF4lkkdqf) | 国内用户推荐（密码: 8888） |
 | **官网** | [magnetgoogo.com](https://magnetgoogo.com) | 截图和详细介绍 |
 
 > **系统要求**：Android 7.0 及以上
