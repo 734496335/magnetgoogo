@@ -1,14 +1,14 @@
-# 磁力古哥 0.3.10 · Magnet Googo 0.3.10
+# 磁力古哥 0.3.11 · Magnet Googo 0.3.11
 
-- 流畅度与账号体验重磅升级：登录全面取消滑块验证码并支持持久有效登录态，注册与找回密码新增算术安全验证补偿与防误登出加固；63 个搜索源按实机真实返回结果时延排序、首包秒出并优化列表与搜索渲染流畅度；影视资源新增全品类「高分」标签与「最近更新 / 最新发布」排序切换，并深度修复后台保活服务竞态与新源解析细节。
-- Major Speed & Account Upgrade: Captcha-free login with persistent sessions and math fallback verification for registration/recovery; 63 search sources ranked by real measured response speed for instant first results and smoother rendering; new Top Rated tag and Updated/Released sorting across Media Resources, plus deeper background service & parser stability fixes.
+- 性能、搜索源与会员体验全面升级：新增 6 个国内直连搜索源，总数扩容至 69 个搜索源 / 106 条实测速度排序线路，并按真实返回速度重排首包更快；新增灵活月卡会员（¥48 / 30 天）并优化会员入口卡片文案与 1.4× 大字体布局适配；全新原生密码学加速（BoringSSL / zlib）与 RSS/HTML/磁链解析及影视本地化全链路提速，滑动浏览与切换更流畅。
+- Major Speed, Source & Membership Upgrade: Expanded to 69 speed-ranked search sources (106 routes) with 6 newly verified direct sources for faster, richer results; introduced flexible Monthly VIP tier (¥48 / 30 days) with refined member cards and 1.4× large-font layout fixes; added native crypto acceleration and full-pipeline parser & localization speedups for smoother browsing.
 
 ## 下载 · Download
 
-- [官方 CDN](https://media.magnetgoogo.com/apk/v0.3.10/app-release.apk)
-- [蓝奏云（密码：8888）](https://wwbdy.lanzn.com/i9cjY4lcz2gb)
+- [官方 CDN](https://media.magnetgoogo.com/apk/v0.3.11/app-release.apk)
+- [蓝奏云（密码：8888）](https://wwbdy.lanzn.com/iwSrr4li3j0b)
 - [官网](https://magnetgoogo.com/)
 
-Android 7.0+ · arm64-v8a · versionCode 25 · 32,265,560 bytes
+Android 7.0+ · arm64-v8a · versionCode 26 · 32,396,952 bytes
 
-SHA-256: a972daa96b193893719d765762a8c2016fbcd7762c8108d868a936aff540be86
+SHA-256: 5c1bc7c3fe5459ad8f6fb7bde7ab19c1eb2628c43b0a702283fd19a5015d8531
