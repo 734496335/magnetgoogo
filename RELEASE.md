@@ -3,13 +3,13 @@
 ### 更新内容
 1. 新增 6 个优质搜索源（共 69 个），资源覆盖更全面
 2. 搜索速度大幅提高，滑动与切换流畅性大幅增加
-3. 新增月卡会员（¥48/月），开通选择更灵活
+3. 影视与动画番剧频道体验升级，多源评分与高清资源更丰富
 4. 修复已知 Bug，提升运行稳定性
 
 ### What's New
 1. Added 6 new search sources (69 total) for broader coverage
 2. Significantly faster search speed and much smoother app performance
-3. Added flexible Monthly VIP option (¥48/month)
+3. Enhanced movies, series & anime channel with richer multi-source ratings
 4. Fixed known bugs and improved stability
 
 ## 下载 · Download
